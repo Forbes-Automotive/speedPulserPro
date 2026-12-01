@@ -1555,7 +1555,7 @@ void connectWifi()
   ota_config_t ocfg = otaDefaultConfig();
   ocfg.fwVersion  = FW_VERSION;
   ocfg.product    = "SpeedPulser Pro";
-  ocfg.githubRepo = "adamforbes92/speedPulserPro"; // Releases/ + releases.json for "Check for updates"
+  ocfg.githubRepo = "Forbes-Automotive/speedPulserPro"; // Releases/ + releases.json for "Check for updates"
   ocfg.boardId    = SPP_BOARD_ID;   // picks this board's images out of releases.json ("boards")
   ocfg.boardName  = SPP_BOARD_NAME; // shown on the OTA tab
   otaManagerInit(&ocfg);
