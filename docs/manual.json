@@ -1,0 +1,142 @@
+{
+  "product": "SpeedPulser Pro",
+  "subtitle": "Installation & Assembly Manual",
+  "firmware": "5.10",
+  "repo": "https://github.com/Forbes-Automotive/speedPulserPro",
+  "pdf_name": "SpeedPulserPro-Installation-Manual",
+  "cover_image": "Images/exploded-view.png",
+  "vars": {
+    "repo_name": "Forbes-Automotive/speedPulserPro",
+    "repo_url": "https://github.com/Forbes-Automotive/speedPulserPro",
+    "fuse": "not needed on the S3 board, which has its own 4 A resettable fuse on the 12 V input; on the DevKit board a 3 A fuse",
+    "power_feed": "The SpeedPulser Pro wants **ignition-switched 12 V** (live only with the ignition on), e.g. the cluster's own ignition feed.",
+    "disclaimer_extra": "**Speed and RPM readings.** The needles show the speed and engine speed the SpeedPulser Pro receives (gearbox sensor, CAN, GPS or Can2Cluster), converted through your calibration and settings. Treat them as approximate: tyre size, wear, GPS reception and calibration all affect them. Forbes Automotive accepts no responsibility for incorrect speed or RPM readings or any speed-related incident."
+  },
+  "plugs": [
+    {
+      "id": "power",
+      "type": "xh",
+      "pins": 3,
+      "title": "Power / RPM out plug (3-pin JST XH)",
+      "subtitle": "Pin 1 is the end furthest from the motor plug.",
+      "labels": [
+        "RPM out (tacho)",
+        "Ground",
+        "+12 V ignition"
+      ],
+      "colours": [
+        "black",
+        "white",
+        "red"
+      ]
+    },
+    {
+      "id": "motor",
+      "type": "xh",
+      "pins": 5,
+      "title": "Motor plug (5-pin JST XH)",
+      "subtitle": "Colours are the motor's own leads.",
+      "labels": [
+        "Motor +",
+        "Feedback (FG)",
+        "Direction",
+        "Motor ground",
+        "PWM"
+      ],
+      "colours": [
+        "red",
+        "white",
+        "yellow",
+        "black",
+        "blue"
+      ]
+    },
+    {
+      "id": "inputs",
+      "type": "xh",
+      "pins": 4,
+      "title": "Inputs / CAN plug (4-pin JST XH)",
+      "subtitle": "Pin 1 (CAN L) is nearest the motor plug. Lead colours vary: go by pin number.",
+      "labels": [
+        "CAN L",
+        "CAN H",
+        "Speed in",
+        "RPM in"
+      ],
+      "colours": [
+        "grey",
+        "grey",
+        "grey",
+        "grey"
+      ]
+    },
+    {
+      "id": "vr",
+      "type": "xh",
+      "pins": 2,
+      "title": "VR sensor plug (2-pin JST XH, right-angle)",
+      "subtitle": "Supplied lead red / black, either way round. The plug goes in through the hole in the side of the box.",
+      "labels": [
+        "VR sensor wire",
+        "VR sensor wire"
+      ],
+      "colours": [
+        "red",
+        "black"
+      ]
+    },
+    {
+      "id": "gps",
+      "type": "xh",
+      "pins": 4,
+      "title": "GPS plug (4-pin JST XH)",
+      "subtitle": "Silkscreen GND-TX-RX-3V. Wire TX to TX, RX to RX.",
+      "labels": [
+        "3.3 V",
+        "RX (to module RX)",
+        "TX (from module TX)",
+        "Ground"
+      ],
+      "colours": [
+        "grey",
+        "grey",
+        "grey",
+        "grey"
+      ]
+    }
+  ],
+  "stills": [
+    {
+      "src": "Images/installation-video.mp4",
+      "width": 640,
+      "frames": {
+        "step-as-shipped": "t=3.6",
+        "step-undo-screws": "t=6.2",
+        "step-slide-out": "t=9.2",
+        "step-shaft-in": "t=12.4",
+        "step-tap-home": "t=14.4",
+        "step-spin-true": "t=17.0",
+        "step-refit": "t=21.6",
+        "step-refit-screws": "t=23.6",
+        "step-flush": "t=26.6",
+        "step-cluster-face-down": "t=29.0",
+        "step-onto-spigot": "t=32.2",
+        "step-securing-pins": "t=35.6",
+        "step-wiring": "t=41.5",
+        "step-join-wifi": "t=45.5",
+        "step-gps-lid": "t=50.2",
+        "step-gps-sky": "t=51.6",
+        "step-source-gps": "t=53.6",
+        "step-gps-rate": "t=55.6",
+        "step-top-mark": "t=61.6",
+        "step-capture-mark": "t=63.6",
+        "step-auto-fill": "t=67.0",
+        "step-speed-test": "t=71.6",
+        "step-tacho": "t=74.2",
+        "step-rpm-test": "t=76.4",
+        "step-tacho-adjust": "t=78.6",
+        "step-tacho-higher": "t=80.4"
+      }
+    }
+  ]
+}

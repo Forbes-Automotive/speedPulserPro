@@ -6,6 +6,8 @@ The current board is the **ESP32-S3** (ESP32-S3-WROOM-1-N16R8) V3 PCB: buck volt
 
 ![SpeedPulser Pro exploded view: lid, optional GPS module and its holder, PCB with ESP32-S3, base, motor, coupler, brass drive shaft, speedo housing and screws](/Images/exploded-view.png)
 
+**Installation & Assembly Manual:** [read it on GitHub](docs/INSTALLATION.md) or [download the print-ready PDF](docs/SpeedPulserPro-Installation-Manual.pdf): plugs and pins, wiring, fitting and first setup, step by step.
+
 ## Contents
 
 - [Features](#features)
