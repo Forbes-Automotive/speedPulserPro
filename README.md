@@ -87,7 +87,7 @@ The current board is the **ESP32-S3** (ESP32-S3-WROOM-1-N16R8) V3 PCB: buck volt
 
 These are the built-in presets for the legacy DevKit board. On the S3 board you calibrate your own cluster with [Drive Calibration](#drive-calibration-s3).
 
-> New models, calibrations and corrections are very welcome: send them in via GitHub or Discord.
+> New models, calibrations and corrections are very welcome: send them in via GitHub or [Discord](https://forbes-automotive.com/discord).
 
 ---
 
